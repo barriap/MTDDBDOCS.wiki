@@ -1,3 +1,3 @@
-**Welcome to the MTDDBDOCS wiki!**
+### **Welcome to the MTDDBDOCS wiki!**
 
-This page containts informations on how to run different DB ****scripts to register  LYSO crystals for MTD
+This page containts informations on how to run different scripts to register on databease LYSO crystals for MTD
