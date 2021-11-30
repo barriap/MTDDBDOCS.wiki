@@ -1,1 +1,0 @@
-[Register LYSO Arrays](https://github.com/barriap/MTDDBDOCS/wiki/ARRAY-REGISTRATION:-INSTRUCTIONS)
