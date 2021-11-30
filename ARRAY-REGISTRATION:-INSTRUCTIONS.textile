@@ -1,6 +1,6 @@
-### ARRAY REGISTRATION: INSTRUCTIONS
 
-3 different ways to register
+3 different ways to register LYSO arrays:
+
 *  Register a single matrix
 <pre><code> python3 registerMatrixBatch.py --barcode 606 --batch TestBatch --producer 9 --type 2 --output Array606_v1.xml </code></pre>
 * Registers several matrices belonging to the same batch (we provide a .csv file)
