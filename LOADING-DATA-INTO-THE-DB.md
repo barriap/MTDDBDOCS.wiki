@@ -1,5 +1,5 @@
 **Data are automatically uploaded at CERN adding the option **--write****
-* user must be authorised by Giovanni
+* user must be authorised by Giovanni Organtini
 * if local username is different from CERN username you need to add the option **--user** followed by your CERN username
 * Before using **--write** open an ssh tunnel
 
