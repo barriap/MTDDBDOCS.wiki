@@ -12,9 +12,9 @@ https://security.web.cern.ch/recommendations/en/ssh_browsing.shtml
 
 # HOW SETUP PROXY
 
-1. `ssh -D 8080 lxtunnel.cern.ch -N -l <youruser>`
+1.`ssh -D 8080 lxtunnel.cern.ch -N -l <youruser>`
 
-2. **macOS setting**
+2. `macOS setting`
 
 * Open the Network Preferences ("System Preferences" -> "Network")
 * Select your Interface which you are using and click on "Advanced..."
@@ -23,7 +23,7 @@ https://security.web.cern.ch/recommendations/en/ssh_browsing.shtml
 * Enter localhost and 8080 in 
 * Click "OK" 
 
-3. **Configuring Firefox**
+3. `Configuring Firefox`
 
 Set the proxy in the preferences: 
 1. Go to about:preferences 
